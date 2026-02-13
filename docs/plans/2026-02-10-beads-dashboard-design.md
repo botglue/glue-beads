@@ -9,7 +9,7 @@ The project is split into two packages: a reusable component library (`beads-cor
 ## Architecture
 
 ```
-beads-ui/
+glue-beads/
 ├── packages/
 │   ├── beads-core/           # Reusable React components + bd client library
 │   │   ├── src/

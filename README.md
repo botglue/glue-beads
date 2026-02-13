@@ -5,7 +5,7 @@ A developer dashboard for visualizing and managing [beads](https://github.com/st
 ## Architecture
 
 ```
-beads-ui/
+glue-beads/
 ├── packages/
 │   ├── beads-core/           # Reusable React components + typed API client
 │   │   ├── src/

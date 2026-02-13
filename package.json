@@ -1,5 +1,5 @@
 {
-  "name": "beads-ui",
+  "name": "glue-beads",
   "private": true,
   "scripts": {
     "dev": "pnpm --filter dashboard dev",
