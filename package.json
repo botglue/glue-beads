@@ -1,0 +1,12 @@
+{
+  "name": "beads-ui",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter dashboard dev",
+    "build": "pnpm --filter beads-core build && pnpm --filter dashboard build",
+    "build:core": "pnpm --filter beads-core build"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}
